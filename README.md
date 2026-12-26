@@ -10,6 +10,12 @@ Dayflow is an Android weekly planner and productivity app designed to help you o
 - Task reminders
 - Time management and productive routines
 
+## App Screenshots
+
+| Weekly Planner | Monthly Calendar |
+| --- | --- |
+| <img src="Screenshot_20261227-010732.png" alt="Dayflow Android weekly planner with daily tasks, reminders and priorities" width="280"> | <img src="Screenshot_20261227-010745.png" alt="Dayflow monthly calendar and daily task manager for Android" width="280"> |
+
 ## Why use Dayflow?
 
 - Plan your week ahead and focus on daily priorities.
